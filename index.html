@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Square Miles to Kilometers Converter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white/90 backdrop-blur-md p-8 rounded-3xl shadow-2xl w-full max-w-lg border border-white/20">
+    <h1 class="text-3xl font-extrabold text-gray-900 text-center mb-8">🌍 Square Miles → Kilometers²</h1>
+
+    <form class="flex flex-col gap-6">
+      <div class="flex flex-col">
+        <label for="miles" class="text-gray-800 font-semibold mb-2">Enter square miles:</label>
+        <input type="number" id="miles" placeholder="e.g., 10" class="px-5 py-3 rounded-2xl border-2 border-gray-300 focus:border-purple-500 focus:ring-2 focus:ring-purple-300 transition-all duration-300 outline-none text-gray-800 font-medium"/>
+      </div>
+
+      <button id ="convert-btn" type="button" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white font-bold py-3 rounded-2xl hover:scale-105 transform transition-all duration-300 shadow-lg">
+        Convert
+      </button>
+
+      <div class="mt-4 text-center">
+        <p class="text-gray-700 font-semibold">Result:</p>
+        <p id = "output" class="text-2xl font-bold text-purple-700 mt-1">-- km²</p>
+      </div>
+    </form>
+  </div>
+<script src = "script.js"></script>
+</html>
